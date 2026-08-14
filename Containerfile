@@ -14,7 +14,7 @@ LABEL org.opencontainers.image.title="Element" \
 RUN set -xe; \
     \
     pkg update; \
-    pkg install -U element-web jq moreutils; \
+    pkg install element-web jq moreutils; \
     \
     if [ -z "${NO_PKGCLEAN}" ]; then \
         pkg clean -a; \
