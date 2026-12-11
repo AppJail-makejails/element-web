@@ -4,7 +4,7 @@ Element (formerly known as Vector and Riot) is a Matrix web client built using t
 
 wikipedia.org/wiki/Element_(software)
 
-<img src="https://camo.githubusercontent.com/f3021a33df97c21e30e9b8cf0e41760990f675605b31d1e3578da0a3238d5c60/68747470733a2f2f692e6962622e636f2f703146593336592f656c656d656e742d7765622e706e67" width="30%" height="auto" alt="Element logo">
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Element_%28software%29_logo_%282020%29.svg" width="30%" height="auto" alt="Element logo">
 
 ## How to use this Makejail
 
@@ -33,8 +33,8 @@ $ appjail oci run -Pd \
 
 ### Arguments (stage: build)
 
-* `element-web_from` (default: `ghcr.io/appjail-makejails/element-web`): Location of OCI image. See also [OCI Configuration](#oci-configuration).
-* `element-web_tag` (default: `latest`): OCI image tag. See also [OCI Configuration](#oci-configuration).
+* `element_web_from` (default: `ghcr.io/appjail-makejails/element-web`): Location of OCI image. See also [OCI Configuration](#oci-configuration).
+* `element_web_tag` (default: `latest`): OCI image tag. See also [OCI Configuration](#oci-configuration).
 
 ### Environment (OCI image)
 
